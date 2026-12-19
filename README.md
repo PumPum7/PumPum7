@@ -1,21 +1,26 @@
-### Hey there 👋, 
+<a href="https://pum.works">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="alps/night.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="alps/day.png">
+    <source media="(prefers-color-scheme: dark)" srcset="alps/night.webp">
+    <img src="alps/day.webp" width="100%" alt="Visit pum.works — a tiny orange fish swims past a hiker on an alpine lake.">
+  </picture>
+</a>
 
-I am a full stack dev from Austria 🇦🇹. I am always interested in learning new things. Feel free to contact me on discord: [pum7](https://discord.com/users/274561812664549376)
+## Servus, I'm Michael.
 
-### 📚 Currently used technologies
+Most people call me **Pum**. I'm a fullstack developer from Austria, currently based in Munich.
 
-* Python
-* Golang
-* Javascript/Typescript 
-* ReactJS (with NextJS) and Svelte (with SvelteKit)
-* Dart and Flutter
-* MongoDB, PostgreSQL, FaunaDB and Firebase
-* HTML, CSS, TailwindCSS
+Lately, I've been spending a lot of time building tools for coding agents and figuring out how to get the most out of new models. Whenever a new one drops, I tend to disappear down a rabbit hole of experiments.
 
+### Currently tinkering with
 
+- **Drover** — A native macOS harness for running multiple coding agents, coordinating teams of them and managing their work from prompt to merged PR.
+- **Model experiments** — Trying new releases against my everyday engineering tasks, tweaking instructions, tools and context management to see what actually works better.
+- **Developer tooling** — Automating the parts of my workflow that annoy me enough to build something about them.
 
-### 📈 My GitHub Stats
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=PumPum7&show_icons=true&theme=gruvbox)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=PumPum7&theme=gruvbox)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PumPum7&layout=compact&theme=gruvbox)
+I still enjoy building things without AI in the name, too. Mostly with TypeScript, Rust, Go and Python.
 
+Outside of software, I'm into cooking, football and spending time in the Austrian Alps.
+
+[Website ↗](https://pum.works) · [Get in touch ↗](https://pum.works/contact) · [Discord ↗](https://discord.com/users/274561812664549376)
