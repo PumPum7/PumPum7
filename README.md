@@ -1,9 +1,13 @@
-<a href="https://pum.works">
+<a href="https://pum.works/#gh-light-mode-only">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="alps/night.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="alps/day.png">
-    <source media="(prefers-color-scheme: dark)" srcset="alps/night.webp">
     <img src="alps/day.webp" width="100%" alt="Visit pum.works — a tiny orange fish swims past a hiker on an alpine lake.">
+  </picture>
+</a>
+<a href="https://pum.works/#gh-dark-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="alps/night.png">
+    <img src="alps/night.webp" width="100%" alt="Visit pum.works — a tiny orange fish swims across a moonlit alpine lake.">
   </picture>
 </a>
 
